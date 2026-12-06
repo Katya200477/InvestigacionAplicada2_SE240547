@@ -1,0 +1,206 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RegexLab JS | Expresiones regulares</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="barra-navegacion">
+            <div class="logo">
+                <span class="simbolo">/.* /</span> RegexLab<span>JS</span>
+            </div>
+            <p>Investigación aplicada 2</p>
+        </nav>
+    </header>
+
+    <main class="contenedor">
+
+        <section class="introduccion">
+            <span class="etiqueta">LABORATORIO INTERACTIVO</span>
+
+            <h1>Expresiones regulares <span>en JavaScript</span></h1>
+
+            <p>
+                Descubriendo el poder de los patrones. Experimentando con
+                diferentes expresiones regulares y comprueba cómo
+                funcionan las validaciones en JavaScript.
+            </p>
+        </section>
+
+        <section class="laboratorio">
+
+            <h2>Prueba una expresión regular</h2>
+
+            <p class="descripcion">
+                Selecciona un tipo de validación e ingresa un valor
+                para comprobar si cumple con el patrón establecido.
+            </p>
+
+            <div class="campo">
+                <label for="tipoValidacion">Tipo de validación</label>
+
+                <select id="tipoValidacion">
+                    <option value="">Selecciona una opción</option>
+                    <option value="correo">Correo electrónico</option>
+                    <option value="telefono">Teléfono de El Salvador</option>
+                    <option value="dui">Formato de DUI</option>
+                    <option value="contrasena">Contraseña segura</option>
+                    <option value="usuario">Nombre de usuario</option>
+                    <option value="personalizada">Expresión personalizada</option>
+                </select>
+            </div>
+
+            <div id="campoPersonalizado" class="campo oculto">
+                <label for="patronPersonalizado">
+                    Escribe tu expresión regular
+                </label>
+
+                <input type="text" id="patronPersonalizado"
+                    placeholder="Ejemplo: ^[A-Z]+$">
+
+                <small>
+                    Escribe el patrón sin las barras diagonales.
+                </small>
+            </div>
+
+            <div class="panel-codigo">
+                <span>EXPRESIÓN REGULAR</span>
+                <code id="expresionMostrada">Selecciona una validación</code>
+            </div>
+
+            <div class="panel-explicacion">
+                <h3>¿Cómo funciona?</h3>
+
+                <p id="explicacion">
+                    Aquí se mostrará la explicación del patrón seleccionado.
+                </p>
+            </div>
+
+            <div class="campo">
+                <label for="valorIngresado">Valor que deseas evaluar</label>
+
+                <input type="text" id="valorIngresado"
+                    placeholder="Ingresa un valor" autocomplete="off">
+            </div>
+
+            <div class="botones">
+                <button type="button" id="btnValidar" class="btn primario">
+                    Validar expresión
+                </button>
+
+                <button type="button" id="btnLimpiar" class="btn secundario">
+                    Limpiar
+                </button>
+            </div>
+
+            <div id="resultado" class="resultado oculto"
+                role="status" aria-live="polite">
+            </div>
+
+            <div class="ejemplos">
+                <h3>¿No sabes qué ingresar?</h3>
+
+                <p>Utiliza nuestros ejemplos para realizar una prueba.</p>
+
+                <div class="botones">
+                    <button type="button" id="btnEjemploValido"
+                        class="btn ejemplo-valido">
+                        Cargar ejemplo válido
+                    </button>
+
+                    <button type="button" id="btnEjemploInvalido"
+                        class="btn ejemplo-invalido">
+                        Cargar ejemplo inválido
+                    </button>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="informacion">
+
+            <h2>Conoce las expresiones regulares</h2>
+
+            <div class="tarjetas">
+
+                <article class="tarjeta">
+                    <span class="icono">^ $</span>
+                    <h3>Validar</h3>
+                    <p>
+                        Comprueba que los datos ingresados cumplan
+                        con un formato determinado.
+                    </p>
+                </article>
+
+                <article class="tarjeta">
+                    <span class="icono">\d</span>
+                    <h3>Buscar</h3>
+                    <p>
+                        Encuentra caracteres o patrones específicos
+                        dentro de una cadena de texto.
+                    </p>
+                </article>
+
+                <article class="tarjeta">
+                    <span class="icono">[ ]</span>
+                    <h3>Extraer</h3>
+                    <p>
+                        Identifica y obtiene información relevante
+                        mediante patrones de búsqueda.
+                    </p>
+                </article>
+
+                <article class="tarjeta">
+                    <span class="icono">.*</span>
+                    <h3>Reemplazar</h3>
+                    <p>
+                        Permite modificar coincidencias dentro
+                        de una cadena de texto.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="referencias">
+            <h2>Recursos para seguir aprendiendo</h2>
+
+            <div class="enlaces">
+                <a href="https://developer.mozilla.org/es/docs/Web/JavaScript/Guide/Regular_expressions"
+                    target="_blank" rel="noopener noreferrer">
+                    MDN Web Docs ↗
+                </a>
+
+                <a href="https://regex101.com/"
+                    target="_blank" rel="noopener noreferrer">
+                    Regex101 ↗
+                </a>
+
+                <a href="https://regexr.com/"
+                    target="_blank" rel="noopener noreferrer">
+                    RegExr ↗
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>RegexLab JS | Investigación aplicada 2</p>
+        <p>Universidad Don Bosco — 2026</p>
+        <p>Desarrollado por Katya Vanessa Sánchez Estrada - SE240547</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
